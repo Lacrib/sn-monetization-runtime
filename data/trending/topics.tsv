@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-11-28T12:44:13.353Z; n=40
-bitcoin	sn:bitcoin	6.83	yes	
-what	hn,sn:AskSN	6.64	yes	
-show	hn	5.65	yes	
-build	hn,sn:bitcoin	4.41	no	RISING
-bitcoin core	sn:bitcoin	3.66	yes	
-bitcoin optech newsletter	sn:bitcoin	3.66	yes	
-czechia	sn:bitcoin	3.49	yes	
-introducing fountain daily growth	sn:AI	3.48	yes	
-abundant mines	sn:bitcoin	3.34	yes	
-landfill-powered	sn:bitcoin	3.34	yes	
-mexico city	sn:bitcoin	3.34	yes	
-blok	sn:AskSN	3.2	no	RISING
-yuval harari	sn:AI	3.1	yes	
-money	sn:AI	3.1	yes	
-stocks	sn:AI	3.1	yes	
-bonds	sn:AI	3.1	yes	
-shared trust	sn:AI	3.1	yes	
-harari	sn:AI	3.1	yes	
-weekly random sports pick	sn:Stacker_Sports	3.06	no	RISING
-blockrise hub	sn:Travel	3.04	yes	
-february	sn:Travel	3.04	yes	
-rotterdam	sn:Travel	3.04	yes	
-bitcoin beginners newsletter	sn:bitcoin_beginners	3.02	no	RISING
-the world update	sn:Stacker_Sports	2.9	no	RISING
-black friday game discussion thread	sn:Stacker_Sports	2.87	no	RISING
-they	sn:chess	2.85	no	RISING
-michael nielsen	hn	2.76	no	RISING
-happy thanksgiving stackers	sn:bitcoin	2.76	yes	
-credit	hn	2.74	no	RISING
-astra solves	hn	2.67	no	RISING
-historical mystery	hn	2.67	no	RISING
-google	hn	2.66	no	RISING
+# generated 2026-11-28T22:23:34.713Z; n=40
+show	hn	5.25	yes	
+czechia	sn:bitcoin	4.12	yes	
+bitcoin	sn:bitcoin	4.12	yes	
+lodging	sn:BooksAndArticles	3.25	yes	
+wayfaring men book club	sn:BooksAndArticles	3.25	yes	
+what	sn:BooksAndArticles	3.25	yes	
+good	sn:BooksAndArticles	3.25	no	RISING
+prester john	sn:BooksAndArticles	3.25	no	RISING
+taprim	sn:bitcoin	3.13	yes	
+build	sn:bitcoin	3.13	yes	
+taproot	sn:bitcoin	3.13	yes	
+sunday leaders bounty	sn:Stacker_Sports	3.04	no	RISING
+grand theft	sn:gaming	2.99	yes	
+play	sn:gaming	2.99	yes	
+your browser	sn:gaming	2.99	yes	
+farewell	hn	2.98	no	RISING
+audible	hn	2.96	no	RISING
+does task framing change how claude code works	hn	2.94	no	RISING
+preliminary study	hn	2.94	no	RISING
+saturday newsletter	sn:meta	2.82	yes	
+messy work makes your job	sn:Politics_And_Law	2.78	no	RISING
+proof	sn:Politics_And_Law	2.78	no	RISING
+the new york times	sn:Politics_And_Law	2.78	no	RISING
+luis garicano	sn:Politics_And_Law	2.78	no	RISING
+google	hn	2.76	no	RISING
+unkernel	hn	2.75	no	RISING
+real linux	hn	2.75	no	RISING
+books	sn:BooksAndArticles	2.75	no	RISING
+articles weekly	sn:BooksAndArticles	2.75	no	RISING
+the balatro timeline	hn	2.74	no	RISING
+moratorium	hn	2.72	no	RISING
+astra solves	hn	2.72	no	RISING
+historical mystery	hn	2.72	no	RISING
+silently	hn	2.67	no	RISING
+cup playoff bracket	sn:Stacker_Sports	2.67	no	RISING
+grand theft anthropic	sn:AI	2.66	yes	
+inspires fighting against	sn:AI	2.66	yes	
+guardian	sn:AI	2.66	yes	
+hurst	sn:AI	2.66	yes	
 edwardian	sn:Photography	2.66	no	RISING
-the balatro timeline	hn	2.63	no	RISING
-unkernel	hn	2.61	no	RISING
-real linux	hn	2.61	no	RISING
-states	hn	2.61	no	RISING
-grok	hn	2.61	no	RISING
-powerful	sn:news	2.6	no	RISING
-macy	sn:news	2.6	no	RISING
