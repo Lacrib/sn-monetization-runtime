@@ -63580,3 +63580,39 @@
 2026-12-01T11:52:23.050Z	1623494	meta	1	202	0	3	6.7	1586396	30	recent@meta|top@meta	SIGNAL	What’s the best way to split a bounty on Stacker News?
 2026-12-01T11:52:23.050Z	1623324	AI	1	153	0	1	11.8	1575305	126	recent@AI|top@AI	SIGNAL	George Hotz says AI is now smarter than him at code and GPU kernels
 2026-12-01T11:52:23.050Z	1623488	bitcoin	1	100	0	1	6.9	296825	5972	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	If Bitcoin is not money, then we failed.
+2026-12-02T02:04:21.933Z	1623680	AMA	2	29106	0	75	10.5	109384	200	recent@AMA|top@AMA	HOT,SIGNAL	James Pierog: Co-Founder and CEO of Glimpse — AMA
+2026-12-02T02:04:21.933Z	1623679	bitcoin	1	26751	0	4	10.5	774147	125	recent@bitcoin|top@bitcoin	HOT,SIGNAL	₿OSS Challenge 2027 | See What You'd Bring to Bitcoin
+2026-12-02T02:04:21.933Z	1623805	AskSN	2	5405	0	32	8.0	724606	14588	recent@econ|top@econ|recent@AskSN	HOT,SIGNAL	What Are Children For? Why Do Ppl Have/Don't Have Kids? (Brooks, The Atlantic)
+2026-12-02T02:04:21.934Z	1623783	math	2	4198	0	19	8.4	724606	14588	recent@math|top@math|recent@econ	HOT,SIGNAL,SELF_POST_OPP	The Maths of Alpha and Beta, How Private Credit is Mostly Fake (FT, Alphaville)
+2026-12-02T02:04:21.934Z	1623826	lightning	1	1462	0	6	7.6	793757	135	recent@lightning|top@lightning	HOT,SIGNAL	Open Letter to Block, Inc.: Please Reconsider Your Relationship with Lightspark
+2026-12-02T02:04:21.934Z	1623765	bitcoin_Mining	1	1307	0	1	8.9	1623758	2	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	UPGRADE: Braiins OS 26.11 is live 🔥
+2026-12-02T02:04:21.934Z	1623631	Politics_And_Law	3	1197	0	4	11.9	401865	8884	recent@Stacker_Stocks|top@Stacker_Stocks|recent@Politics_And_Law	HOT,SIGNAL	Progressive Darling Rep. Ro Khanna Wins Title For Most Stock Trades in Congress
+2026-12-02T02:04:21.934Z	1623820	bitcoin	1	1152	0	1	7.7	223678	6679	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	bLIP-74: out of band payloads attached to payments over blinded paths
+2026-12-02T02:04:21.934Z	1623748	bitcoin	1	1070	0	2	9.5	280679	24150	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Post-Quantum Bitcoin (PQB): Quantum-Resistant, No Fork
+2026-12-02T02:04:21.934Z	1623643	lightning	1	1023	0	1	11.4	440729	388	recent@lightning|top@lightning	HOT,SIGNAL	Biggest Channel Opened Today (3.2 BTC) + New Node Spotlight (033eab80f89607061…)
+2026-12-02T02:04:21.934Z	1624019	Education	2	871	0	1	2.4	48657	17172	recent@Education|top@Education	SIGNAL	Need we more evidence that college is consumption, not a productive investment?
+2026-12-02T02:04:21.934Z	1623841	bitcoin	1	859	0	3	7.3	126503	889	recent@bitcoin|top@bitcoin|recent@lightning	SIGNAL	Bark pay: self-custodial payment processor on Bark
+2026-12-02T02:04:21.934Z	1623995	Politics_And_Law	3	816	0	13	2.9	401865	8884	recent@econ|top@econ|recent@Stacker_Stocks	SIGNAL,SELF_POST_OPP	The Oracle of Omaha Has Died, Warren Buffet Passes Away At 96
+2026-12-02T02:04:21.934Z	1623835	events	3	795	0	3	7.3	724606	14588	recent@bitcoin|top@bitcoin|recent@econ	SIGNAL	Bitcoin x Austrian Economics in Oslo, April 23rd (BPI Norge)
+2026-12-02T02:04:21.934Z	1623865	AI	1	646	0	1	6.7	12309	3791	recent@AI|top@AI|recent@econ	SIGNAL	OpenAI is struggling to raise $20 billion
+2026-12-02T02:04:21.934Z	1623952	charts_and_maps	2	641	0	2	4.9	74100	14071	recent@charts_and_maps|top@charts_and_maps	SIGNAL	Annual death rate from natural disasters
+2026-12-02T02:04:21.934Z	1623744	Animal_World	3	570	0	2	9.6	88988	50292	recent@Animal_World|top@Animal_World|recent@HealthAndFitness	SIGNAL	4 years and too many treats
+2026-12-02T02:04:21.934Z	1623640	AskSN	2	550	0	8	11.6	280679	24150	recent@AskSN|top@AskSN	SIGNAL,SELF_POST_OPP	What are we gonna do with these funds?
+2026-12-02T02:04:21.934Z	1623917	bitcoin_Mining	1	537	0	6	5.8	9274	30263	recent@bitcoin_Mining|top@bitcoin_Mining	SIGNAL	Hashprice just printed another all time low, and this one feels different
+2026-12-02T02:04:21.934Z	1623836	Stacker_Sports	3	536	0	11	7.3	88988	50292	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL,SELF_POST_OPP	DeShaun Watson out for the season
+2026-12-02T02:04:21.934Z	1623641	Politics_And_Law	3	520	0	9	11.5	401865	8884	recent@Christianity|top@Christianity|recent@Politics_And_Law	SIGNAL,SELF_POST_OPP	Israeli Extremists Attack 2 Palestinian Churches in West Bank
+2026-12-02T02:04:21.934Z	1623714	bitcoin	1	467	0	0	9.9	74100	14071	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	SIGNAL	LN Solo | Bitcoin Solo Mining, Pay With Lightning Network
+2026-12-02T02:04:21.934Z	1623857	bitcoin	1	440	0	0	6.9	74100	14071	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	SIGNAL	256 Red Team Advent Calendar 2026
+2026-12-02T02:04:21.934Z	1623754	econ	2	438	0	2	9.2	280679	24150	recent@econ|top@econ	SIGNAL	You Can Learn a Lot from Economist Walter E. Williams
+2026-12-02T02:04:21.934Z	1624054	Politics_And_Law	3	379	0	1	1.3	375005	2452	recent@Politics_And_Law|top@Politics_And_Law	FRESH,SIGNAL	Have you ever come close to being a victim of human trafficking?
+2026-12-02T02:04:21.934Z	1623963	Animal_World	3	330	0	3	4.5	375005	2452	recent@Animal_World|top@Animal_World	SIGNAL	Christmas tree and cats
+2026-12-02T02:04:21.934Z	1623890	Stacker_Sports	3	292	0	2	6.1	9274	30263	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL	SN BETS: Sabres vs Oilers. Time to Bounce back Game #27 of 84!
+2026-12-02T02:04:21.934Z	1623806	movies	3	280	0	0	8.0	984933	3187	recent@news|top@news|recent@movies	SIGNAL	MICHAEL CAINE HAS PASSED AWAY
+2026-12-02T02:04:21.934Z	1623770	movies	3	272	0	4	8.7	44609	3383	recent@news|top@news|recent@movies	SIGNAL	Oscar-winning actor Michael Caine dies at 93
+2026-12-02T02:04:21.934Z	1623860	bitcoinplusplus	1	210	0	0	6.8	280679	24150	recent@bitcoinplusplus|top@bitcoinplusplus	SIGNAL	Bitcoin++ Advent Calendar
+2026-12-02T02:04:21.934Z	1623977	bitcoin_Mining	1	207	0	0	3.7	1054143	1556	recent@bitcoin_Mining|top@bitcoin_Mining	SIGNAL	American Bitcoin to Get Up to $460M From Hut 8 to Vacate Mining Sites
+2026-12-02T02:04:21.934Z	1623760	DIY	3	190	0	2	8.9	370699	384	recent@DIY|top@DIY	SIGNAL	9TB data center inside coffee table
+2026-12-02T02:04:21.934Z	1624028	bitcoin	1	137	0	0	2.3	296825	5974	recent@econ|top@econ	SIGNAL	Warren Buffet Dead At 96
+2026-12-02T02:04:21.934Z	1623759	HealthAndFitness	3	135	0	0	9.0	698001	9911	recent@HealthAndFitness|top@HealthAndFitness	SIGNAL	[Abs 25] 12/1/26 218.1💪
+2026-12-02T02:04:21.934Z	1623653	news	2	113	0	0	11.1	51481	4392	recent@news|top@news	SIGNAL	UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones
+2026-12-02T02:04:21.934Z	1623750	Stacker_Sports	3	110	0	2	9.4	88988	50292	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL	Peter Griffin Week 12 recap
